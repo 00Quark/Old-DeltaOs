@@ -1,0 +1,22 @@
+
+  ____  _____ _    _____  _      _____ ___  ____  ____  
+ |  _ \| ____| |  |_   _|/ \    / ___// _ \|  _ \|  _ \ 
+ | | | |  _| | |    | | / _ \  | |   | | | | |_) | |_) |
+ | |_| | |___| |___ | |/ ___ \ | |___| |_| |  _ <|  __/ 
+ |____/|_____|_____||_/_/   \_\ \____\\___/|_| \_\_|    
+
+ID: CTR-3729
+CLIENTE: Quamtum
+
+[ ] 03Q4C | SUPERVISOR | 🟢 ACT
+[ ] 23F5E | INSPETOR | 🟢 ACT
+[ ] RX2V1 | OFICIAL SR | 🟢 ACT
+[ ] 2GNO4 | OFICIAL SR | 🟢 ACT
+[ ] XZOVO | OFICIAL | 🟢 ACT
+[ ] 2MT0U | OFICIAL | 🟢 ACT
+[ ] 8KECW | OFICIAL | 🟢 ACT
+[ ] W3ZQX | OFICIAL | 🟢 ACT
+[ ] 1S4A5 | OFICIAL | 🟢 ACT
+[ ] 4I99D | OFICIAL | 🟢 ACT
+[ ] Y1QLP | OFICIAL | 🟢 ACT
+[ ] YPT3N | OFICIAL | 🟢 ACT

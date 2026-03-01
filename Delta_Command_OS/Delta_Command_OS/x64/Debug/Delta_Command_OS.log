@@ -1,0 +1,8 @@
+﻿  Delta_Command_OS.cpp
+C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\Delta_Command_OS.cpp(209,55): warning C4267: 'argumento': conversão de 'size_t' para '_Ty', possível perda de dados
+C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\Delta_Command_OS.cpp(209,55): warning C4267:         with
+C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\Delta_Command_OS.cpp(209,55): warning C4267:         [
+C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\Delta_Command_OS.cpp(209,55): warning C4267:             _Ty=int
+C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\Delta_Command_OS.cpp(209,55): warning C4267:         ]
+C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\Delta_Command_OS.cpp(278,11): warning C4267: 'inicializando': conversão de 'size_t' para 'int', possível perda de dados
+  Delta_Command_OS.vcxproj -> C:\Users\Desktop\Documents\[DOs]\Delta_Command_OS\x64\Debug\Delta_Command_OS.exe

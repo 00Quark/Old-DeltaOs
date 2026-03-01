@@ -1,0 +1,24 @@
+
+  ____  _____ _    _____  _      _____ ___  ____  ____  
+ |  _ \| ____| |  |_   _|/ \    / ___// _ \|  _ \|  _ \ 
+ | | | |  _| | |    | | / _ \  | |   | | | | |_) | |_) |
+ | |_| | |___| |___ | |/ ___ \ | |___| |_| |  _ <|  __/ 
+ |____/|_____|_____||_/_/   \_\ \____\\___/|_| \_\_|    
+
+CONTRATO ID: CTR-3833
+CLIENTE: quantum
+
+[ ] TZFIC | SUPERVISOR | 🟢 ACT
+[ ] 66K8S | OFICIAL | 🟢 ACT
+[ ] H9VUA | OFICIAL | 🟢 ACT
+[ ] DR8QG | OFICIAL | 🟢 ACT
+[ ] 23TDW | OFICIAL | 🟢 ACT
+[ ] ZFFHL | OFICIAL | 🟢 ACT
+[ ] E67GE | OFICIAL | 🟢 ACT
+[ ] 5GAPD | OFICIAL | 🟢 ACT
+[ ] WIHKE | OFICIAL | 🟢 ACT
+[ ] XU35A | OFICIAL | 🟢 ACT
+[ ] K9114 | OFICIAL | 🟢 ACT
+[ ] PDIE1 | OFICIAL | 🟢 ACT
+[ ] 3YO4Y | OFICIAL | 🟢 ACT
+[ ] XX54J | OFICIAL | 🟢 ACT
